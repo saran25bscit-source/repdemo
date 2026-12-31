@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'checklist_screen.dart';
+
 class _DisasterGuide {
   const _DisasterGuide({
     required this.title,
@@ -110,7 +112,20 @@ class GuideScreen extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Disaster Safety Guide')),
+      appBar: AppBar(
+        title: const Text('Disaster Safety Guide'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.checklist_rounded),
+            tooltip: 'Preparedness Checklist',
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const ChecklistScreen()),
+              );
+            },
+          ),
+        ],
+      ),
       body: LayoutBuilder(
         builder: (context, constraints) {
           final isWide = constraints.maxWidth >= 600;
