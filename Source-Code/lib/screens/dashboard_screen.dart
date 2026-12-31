@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'calendar_screen.dart';
 import 'emergency_contacts_screen.dart';
 import 'notifications_screen.dart';
+import 'progress_dashboard_screen.dart';
 import 'search_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
@@ -57,6 +58,16 @@ class DashboardScreen extends StatelessWidget {
                           ],
                         ),
                       ),
+                      IconButton.filledTonal(
+                        onPressed: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const ProgressDashboardScreen()),
+                          );
+                        },
+                        icon: const Icon(Icons.bar_chart_rounded),
+                        tooltip: 'Programs Tracking',
+                      ),
+                      const SizedBox(width: 8),
                       IconButton.filledTonal(
                         onPressed: () {
                           Navigator.of(context).push(
