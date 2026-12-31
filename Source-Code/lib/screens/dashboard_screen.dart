@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'calendar_screen.dart';
+
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({
     super.key,
@@ -134,9 +136,13 @@ class DashboardScreen extends StatelessWidget {
                         onTap: onCalculate,
                       ),
                       _QuickActionButton(
-                        icon: Icons.history_rounded,
-                        label: 'History',
-                        onTap: onOpenHistory ?? onCalculate,
+                        icon: Icons.calendar_month_rounded,
+                        label: 'Calendar',
+                        onTap: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const CalendarScreen()),
+                          );
+                        },
                       ),
                       _QuickActionButton(
                         icon: Icons.menu_book_rounded,
