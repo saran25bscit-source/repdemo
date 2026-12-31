@@ -2,6 +2,25 @@
 
 ---
 
+## [ae272ef] - 2026-12-31 12:16:30 IST
+
+- **Progression**: `8db6579` --> `2435248` --> `ae272ef`
+- **Old Commit Hash**: `8db6579`
+- **New Commit Hash**: `ae272ef`
+- **Timestamp (IST)**: `2026-12-31 12:16:30 IST`
+- **Commit Message**: `feat(settings): add user profile editing, theme selection, privacy, and logout`
+
+### Progression Summary
+Added `ProfileSettingsScreen` (`screens/profile_settings_screen.dart`) with profile editing (name and email persisted in `shared_preferences`).
+Included a `SegmentedButton` for theme selection (`System`, `Light`, `Dark`), a privacy & local data dialog, and a logout confirmation flow wired to `AuthService.logout()`.
+Added a **Profile & Settings** icon button to the `DashboardScreen` header.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [8db6579] - 2026-12-31 12:14:30 IST
 
 - **Progression**: `39f6bd0` --> `959b006` --> `8db6579`
