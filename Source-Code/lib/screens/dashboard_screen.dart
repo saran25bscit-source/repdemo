@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'calendar_screen.dart';
 import 'emergency_contacts_screen.dart';
+import 'notifications_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({
@@ -57,12 +58,12 @@ class DashboardScreen extends StatelessWidget {
                       ),
                       IconButton.filledTonal(
                         onPressed: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('No new emergency alerts.')),
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const NotificationsScreen()),
                           );
                         },
                         icon: const Icon(Icons.notifications_outlined),
-                        tooltip: 'Alerts',
+                        tooltip: 'Notifications',
                       ),
                     ],
                   ),
