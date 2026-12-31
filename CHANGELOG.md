@@ -2,6 +2,25 @@
 
 ---
 
+## [fb7555f] - 2026-12-31 11:05:45 IST
+
+- **Progression**: `6c40779` --> `530a0c2` --> `fb7555f`
+- **Old Commit Hash**: `6c40779`
+- **New Commit Hash**: `fb7555f`
+- **Timestamp (IST)**: `2026-12-31 11:05:45 IST`
+- **Commit Message**: `feat(tasks): add task management with deadlines, priorities, and status tracking`
+
+### Progression Summary
+Added `TaskItem` model (`models/task_item.dart`) storing title, description, deadline, priority, and completion status with JSON serialization.
+Created `TasksScreen` (`screens/tasks_screen.dart`) with `All`, `Pending`, and `Done` filter chips, completion checkboxes, add/edit dialogs (`showDatePicker` + priority dropdown), and delete support backed by `shared_preferences`.
+Updated `MainShell` (`app.dart`) to show the **Tasks** tab.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [6c40779] - 2026-12-31 11:02:15 IST
 
 - **Progression**: `21a9e08` --> `e20b544` --> `6c40779`
