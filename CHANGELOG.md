@@ -2,6 +2,25 @@
 
 ---
 
+## [4d757eb] - 2026-12-31 12:03:00 IST
+
+- **Progression**: `8780562` --> `18f8424` --> `4d757eb`
+- **Old Commit Hash**: `8780562`
+- **New Commit Hash**: `4d757eb`
+- **Timestamp (IST)**: `2026-12-31 12:03:00 IST`
+- **Commit Message**: `feat(search): add global search with category, date, and status filters`
+
+### Progression Summary
+Added `SearchScreen` (`screens/search_screen.dart`) to search across volunteers, shifts, and tasks from `shared_preferences`.
+Included category filter chips (`All`, `Volunteers`, `Shifts`, `Tasks`), a status dropdown (`All`, `Pending`, `Completed`), and a date picker filter with clear action.
+Added a **Search** icon button to `DashboardScreen` for quick access.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [8780562] - 2026-12-31 12:01:10 IST
 
 - **Progression**: `5a13d5d` --> `05f7651` --> `8780562`
