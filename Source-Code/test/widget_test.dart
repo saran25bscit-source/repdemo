@@ -3,11 +3,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shiftaid/app.dart';
 
 void main() {
-  testWidgets('App shell renders navigation', (tester) async {
+  testWidgets('Splash screen renders ShiftAid branding', (tester) async {
     await tester.pumpWidget(const ShiftAidApp());
     expect(find.text('ShiftAid'), findsOneWidget);
-    expect(find.text('Calculate'), findsOneWidget);
-    expect(find.text('History'), findsOneWidget);
-    expect(find.text('Guide'), findsOneWidget);
+    expect(find.text('Loading workspace...'), findsOneWidget);
   });
 }
