@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'calendar_screen.dart';
+import 'emergency_contacts_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({
@@ -150,11 +151,11 @@ class DashboardScreen extends StatelessWidget {
                         onTap: onOpenGuide ?? onCalculate,
                       ),
                       _QuickActionButton(
-                        icon: Icons.verified_user_rounded,
-                        label: 'Check In',
+                        icon: Icons.call_rounded,
+                        label: 'Contacts',
                         onTap: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('Volunteer check-in recorded.')),
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const EmergencyContactsScreen()),
                           );
                         },
                       ),
