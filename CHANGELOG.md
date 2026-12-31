@@ -2,6 +2,25 @@
 
 ---
 
+## [02bf622] - 2026-12-31 11:56:20 IST
+
+- **Progression**: `b8fd0e1` --> `dc8afb5` --> `02bf622`
+- **Old Commit Hash**: `b8fd0e1`
+- **New Commit Hash**: `02bf622`
+- **Timestamp (IST)**: `2026-12-31 11:56:20 IST`
+- **Commit Message**: `feat(assignments): add volunteer assignment system with role and status tracking`
+
+### Progression Summary
+Added `AssignmentsScreen` (`screens/assignments_screen.dart`) to assign volunteers to emergency tasks with responsibilities, availability, and tap-to-cycle status (`Assigned` / `In Progress` / `Completed`).
+Persisted assignments offline using `shared_preferences` (`shiftaid_assignments`) with delete support.
+Added an **Assignments** action button to the `VolunteersScreen` app bar.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [b8fd0e1] - 2026-12-31 11:53:40 IST
 
 - **Progression**: `6a60392` --> `475ce5a` --> `b8fd0e1`
