@@ -2,6 +2,25 @@
 
 ---
 
+## [d45824e] - 2026-12-31 12:20:30 IST
+
+- **Progression**: `aac1ade` --> `db90443` --> `d45824e`
+- **Old Commit Hash**: `aac1ade`
+- **New Commit Hash**: `d45824e`
+- **Timestamp (IST)**: `2026-12-31 12:20:30 IST`
+- **Commit Message**: `feat(ui): add smooth transitions, button polish, and reusable loader animation`
+
+### Progression Summary
+Added `ShiftAidLoader` (`widgets/shiftaid_loader.dart`) with a lightweight `TweenAnimationBuilder` scale-in animation for loading states.
+Configured `FadeUpwardsPageTransitionsBuilder` for Android and refined `FilledButtonThemeData` and `OutlinedButtonThemeData` in `app_theme.dart`.
+Wrapped tab switching in `MainShell` (`app.dart`) with a 220ms `AnimatedSwitcher` for smooth transitions.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [aac1ade] - 2026-12-31 12:18:15 IST
 
 - **Progression**: `ae272ef` --> `9294ddb` --> `aac1ade`
