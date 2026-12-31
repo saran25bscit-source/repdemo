@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'calendar_screen.dart';
 import 'emergency_contacts_screen.dart';
 import 'notifications_screen.dart';
+import 'search_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({
@@ -56,6 +57,16 @@ class DashboardScreen extends StatelessWidget {
                           ],
                         ),
                       ),
+                      IconButton.filledTonal(
+                        onPressed: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute(builder: (_) => const SearchScreen()),
+                          );
+                        },
+                        icon: const Icon(Icons.search_rounded),
+                        tooltip: 'Search',
+                      ),
+                      const SizedBox(width: 8),
                       IconButton.filledTonal(
                         onPressed: () {
                           Navigator.of(context).push(
