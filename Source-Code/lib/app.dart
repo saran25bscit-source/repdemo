@@ -36,7 +36,11 @@ class _MainShellState extends State<MainShell> {
   @override
   Widget build(BuildContext context) {
     final destinations = <Widget>[
-      DashboardScreen(onCalculate: () => setState(() => _selectedIndex = 1)),
+      DashboardScreen(
+        onCalculate: () => setState(() => _selectedIndex = 1),
+        onOpenHistory: () => setState(() => _selectedIndex = 2),
+        onOpenGuide: () => setState(() => _selectedIndex = 3),
+      ),
       const CalculatorScreen(),
       const HistoryScreen(),
       const GuideScreen(),

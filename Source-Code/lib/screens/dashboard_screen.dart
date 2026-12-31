@@ -1,9 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
 class DashboardScreen extends StatelessWidget {
-  const DashboardScreen({super.key, required this.onCalculate});
+  const DashboardScreen({
+    super.key,
+    required this.onCalculate,
+    this.onOpenHistory,
+    this.onOpenGuide,
+  });
 
   final VoidCallback onCalculate;
+  final VoidCallback? onOpenHistory;
+  final VoidCallback? onOpenGuide;
 
   @override
   Widget build(BuildContext context) {
@@ -30,7 +37,7 @@ class DashboardScreen extends StatelessWidget {
                           color: colors.primary.withValues(alpha: 0.12),
                           borderRadius: BorderRadius.circular(14),
                         ),
-                        child: Icon(Icons.schedule_rounded, color: colors.primary, size: 26),
+                        child: Icon(Icons.health_and_safety_rounded, color: colors.primary, size: 26),
                       ),
                       const SizedBox(width: 12),
                       Expanded(
@@ -39,119 +46,149 @@ class DashboardScreen extends StatelessWidget {
                           children: [
                             Text('ShiftAid', style: textTheme.headlineMedium),
                             Text(
-                              'Smart shift planning & handovers',
+                              'Disaster safety & volunteer planning',
                               style: textTheme.bodyMedium,
                             ),
                           ],
                         ),
                       ),
+                      IconButton.filledTonal(
+                        onPressed: () {
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(content: Text('No new emergency alerts.')),
+                          );
+                        },
+                        icon: const Icon(Icons.notifications_outlined),
+                        tooltip: 'Alerts',
+                      ),
                     ],
                   ),
-                  const SizedBox(height: 24),
-                  Container(
-                    padding: const EdgeInsets.all(24),
-                    decoration: BoxDecoration(
-                      gradient: const LinearGradient(
-                        begin: Alignment.topLeft,
-                        end: Alignment.bottomRight,
-                        colors: [Color(0xFF0D47A1), Color(0xFF1E88E5)],
-                      ),
-                      borderRadius: BorderRadius.circular(24),
-                      boxShadow: [
-                        BoxShadow(
-                          color: const Color(0xFF1565C0).withValues(alpha: 0.25),
-                          blurRadius: 18,
-                          offset: const Offset(0, 8),
-                        ),
-                      ],
+                  const SizedBox(height: 20),
+
+                  // Emergency Update Banner
+                  Card(
+                    color: const Color(0xFFE3F2FD),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(18),
+                      side: const BorderSide(color: Color(0xFF90CAF9)),
                     ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                          decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: 0.18),
-                            borderRadius: BorderRadius.circular(999),
+                    child: Padding(
+                      padding: const EdgeInsets.all(16),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.all(8),
+                            decoration: BoxDecoration(
+                              color: const Color(0xFF1565C0),
+                              borderRadius: BorderRadius.circular(12),
+                            ),
+                            child: const Icon(Icons.campaign_rounded, color: Colors.white, size: 20),
                           ),
-                          child: const Text(
-                            'TODAY OVERVIEW',
-                            style: TextStyle(
-                              color: Colors.white,
-                              fontSize: 11,
-                              fontWeight: FontWeight.w700,
-                              letterSpacing: 0.8,
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Text(
+                                      'Emergency Update',
+                                      style: textTheme.titleMedium?.copyWith(color: const Color(0xFF0D47A1)),
+                                    ),
+                                    const Spacer(),
+                                    const Text(
+                                      '10m ago',
+                                      style: TextStyle(fontSize: 12, color: Color(0xFF1565C0)),
+                                    ),
+                                  ],
+                                ),
+                                const SizedBox(height: 4),
+                                const Text(
+                                  'Heavy rainfall advisory in Zone B. Relief teams confirm supply kits before the 02:00 PM handover.',
+                                  style: TextStyle(fontSize: 13, color: Color(0xFF1F3650), height: 1.4),
+                                ),
+                              ],
                             ),
                           ),
-                        ),
-                        const SizedBox(height: 12),
-                        const Text(
-                          'Keep every shift organized and on track',
-                          style: TextStyle(
-                            color: Colors.white,
-                            fontSize: 22,
-                            fontWeight: FontWeight.w800,
-                            height: 1.25,
-                          ),
-                        ),
-                        const SizedBox(height: 8),
-                        const Text(
-                          'Log hours, review handovers, and access quick shift guides offline.',
-                          style: TextStyle(color: Colors.white70, fontSize: 14, height: 1.4),
-                        ),
-                        const SizedBox(height: 20),
-                        FilledButton.icon(
-                          onPressed: onCalculate,
-                          style: FilledButton.styleFrom(
-                            backgroundColor: Colors.white,
-                            foregroundColor: const Color(0xFF1565C0),
-                            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-                          ),
-                          icon: const Icon(Icons.add_task_rounded),
-                          label: const Text(
-                            'Plan a shift',
-                            style: TextStyle(fontWeight: FontWeight.w700),
-                          ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
-                  const SizedBox(height: 24),
-                  Text('Quick Metrics', style: textTheme.titleLarge),
+                  const SizedBox(height: 20),
+
+                  // Quick Access Buttons
+                  Text('Quick Access', style: textTheme.titleLarge),
                   const SizedBox(height: 12),
                   GridView.count(
                     crossAxisCount: isWide ? 4 : 2,
                     mainAxisSpacing: 12,
                     crossAxisSpacing: 12,
-                    childAspectRatio: isWide ? 1.35 : 1.4,
+                    childAspectRatio: isWide ? 2.4 : 2.2,
                     shrinkWrap: true,
                     physics: const NeverScrollableScrollPhysics(),
-                    children: const [
-                      _MetricCard(
-                        icon: Icons.access_time_filled_rounded,
-                        label: 'This Week',
-                        value: '38.5 hrs',
-                        accent: Color(0xFF1565C0),
+                    children: [
+                      _QuickActionButton(
+                        icon: Icons.add_task_rounded,
+                        label: 'Plan Shift',
+                        onTap: onCalculate,
                       ),
-                      _MetricCard(
-                        icon: Icons.swap_horiz_rounded,
-                        label: 'Handovers',
-                        value: '4 pending',
-                        accent: Color(0xFF0288D1),
+                      _QuickActionButton(
+                        icon: Icons.history_rounded,
+                        label: 'History',
+                        onTap: onOpenHistory ?? onCalculate,
                       ),
-                      _MetricCard(
-                        icon: Icons.check_circle_rounded,
-                        label: 'Completed',
-                        value: '12 shifts',
-                        accent: Color(0xFF1976D2),
+                      _QuickActionButton(
+                        icon: Icons.menu_book_rounded,
+                        label: 'Safety Guide',
+                        onTap: onOpenGuide ?? onCalculate,
                       ),
-                      _MetricCard(
-                        icon: Icons.event_available_rounded,
-                        label: 'Next Shift',
-                        value: '09:00 AM',
-                        accent: Color(0xFF0D47A1),
+                      _QuickActionButton(
+                        icon: Icons.verified_user_rounded,
+                        label: 'Check In',
+                        onTap: () {
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(content: Text('Volunteer check-in recorded.')),
+                          );
+                        },
                       ),
                     ],
+                  ),
+                  const SizedBox(height: 24),
+
+                  // Upcoming Shifts
+                  Text('Upcoming Shifts', style: textTheme.titleLarge),
+                  const SizedBox(height: 12),
+                  const _ShiftCard(
+                    title: 'Morning Relief Coordination',
+                    time: '09:00 AM - 01:00 PM',
+                    location: 'Zone A Command Hub',
+                    status: 'Active',
+                  ),
+                  const SizedBox(height: 10),
+                  const _ShiftCard(
+                    title: 'Supply Kit Distribution',
+                    time: '02:00 PM - 06:00 PM',
+                    location: 'Zone B Shelter',
+                    status: 'Upcoming',
+                  ),
+                  const SizedBox(height: 24),
+
+                  // Priority Tasks
+                  Text('Priority Tasks', style: textTheme.titleLarge),
+                  const SizedBox(height: 12),
+                  const _TaskCard(
+                    icon: Icons.inventory_2_outlined,
+                    title: 'Verify first-aid kit inventory',
+                    subtitle: 'Due before 12:30 PM handover',
+                    priority: 'High',
+                  ),
+                  const SizedBox(height: 10),
+                  const _TaskCard(
+                    icon: Icons.phone_in_talk_outlined,
+                    title: 'Confirm radio check with Zone B lead',
+                    subtitle: 'Scheduled for 01:45 PM',
+                    priority: 'Medium',
                   ),
                 ],
               ),
@@ -163,46 +200,155 @@ class DashboardScreen extends StatelessWidget {
   }
 }
 
-class _MetricCard extends StatelessWidget {
-  const _MetricCard({
+class _QuickActionButton extends StatelessWidget {
+  const _QuickActionButton({
     required this.icon,
     required this.label,
-    required this.value,
-    required this.accent,
+    required this.onTap,
   });
 
   final IconData icon;
   final String label;
-  final String value;
-  final Color accent;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Card(
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(20),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+          child: Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: colors.primary.withValues(alpha: 0.1),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Icon(icon, color: colors.primary, size: 20),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  label,
+                  style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13),
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ShiftCard extends StatelessWidget {
+  const _ShiftCard({
+    required this.title,
+    required this.time,
+    required this.location,
+    required this.status,
+  });
+
+  final String title;
+  final String time;
+  final String location;
+  final String status;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
     final textTheme = Theme.of(context).textTheme;
+    final isActive = status == 'Active';
+
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        child: Row(
           children: [
             Container(
-              padding: const EdgeInsets.all(8),
+              padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: accent.withValues(alpha: 0.1),
+                color: colors.primary.withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(12),
               ),
-              child: Icon(icon, color: accent, size: 22),
+              child: Icon(Icons.schedule_rounded, color: colors.primary),
             ),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(value, style: textTheme.titleLarge),
-                const SizedBox(height: 2),
-                Text(label, style: textTheme.bodyMedium?.copyWith(fontSize: 12)),
-              ],
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(title, style: textTheme.titleMedium),
+                  const SizedBox(height: 4),
+                  Text('$time  •  $location', style: textTheme.bodyMedium?.copyWith(fontSize: 12)),
+                ],
+              ),
+            ),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+              decoration: BoxDecoration(
+                color: isActive ? const Color(0xFFE3F2FD) : const Color(0xFFF1F5F9),
+                borderRadius: BorderRadius.circular(999),
+              ),
+              child: Text(
+                status,
+                style: TextStyle(
+                  fontSize: 11,
+                  fontWeight: FontWeight.w700,
+                  color: isActive ? const Color(0xFF1565C0) : const Color(0xFF475569),
+                ),
+              ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+class _TaskCard extends StatelessWidget {
+  const _TaskCard({
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    required this.priority,
+  });
+
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final String priority;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
+    return Card(
+      child: ListTile(
+        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+        leading: Container(
+          padding: const EdgeInsets.all(8),
+          decoration: BoxDecoration(
+            color: colors.primary.withValues(alpha: 0.1),
+            borderRadius: BorderRadius.circular(10),
+          ),
+          child: Icon(icon, color: colors.primary, size: 20),
+        ),
+        title: Text(title, style: textTheme.titleMedium),
+        subtitle: Text(subtitle, style: textTheme.bodyMedium?.copyWith(fontSize: 12)),
+        trailing: Text(
+          priority,
+          style: TextStyle(
+            fontSize: 11,
+            fontWeight: FontWeight.w700,
+            color: priority == 'High' ? const Color(0xFF0D47A1) : const Color(0xFF5C6F84),
+          ),
         ),
       ),
     );
