@@ -2,6 +2,26 @@
 
 ---
 
+## [eec8f89] - 2026-12-31 10:55:15 IST
+
+- **Progression**: `f97e17f` --> `624e697` --> `eec8f89`
+- **Old Commit Hash**: `f97e17f`
+- **New Commit Hash**: `eec8f89`
+- **Timestamp (IST)**: `2026-12-31 10:55:15 IST`
+- **Commit Message**: `feat(ui): add animated shiftaid splash screen and onboarding flow`
+
+### Progression Summary
+Added `SplashScreen` with a blue gradient background, animated ShiftAid logo badge (fade + scale), tagline, and loading spinner.
+Configured automatic navigation from `SplashScreen` to `OnboardingScreen` after a 2-second timer.
+Added a 3-slide `OnboardingScreen` with skip/next/get-started controls that enters `MainShell`.
+Updated `app.dart` to launch on `SplashScreen` and updated `test/widget_test.dart` to verify splash branding.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [f97e17f] - 2026-12-31 10:53:30 IST
 
 - **Progression**: `d5f744f` --> `a636f6f` --> `f97e17f`
