@@ -2,6 +2,26 @@
 
 ---
 
+## [aaed0e6] - 2026-12-31 10:56:40 IST
+
+- **Progression**: `eec8f89` --> `e39f09e` --> `aaed0e6`
+- **Old Commit Hash**: `eec8f89`
+- **New Commit Hash**: `aaed0e6`
+- **Timestamp (IST)**: `2026-12-31 10:56:40 IST`
+- **Commit Message**: `feat(onboarding): explain disaster safety and volunteer planning`
+
+### Progression Summary
+Updated the three onboarding slides in `onboarding_screen.dart` to focus on disaster safety and volunteer planning.
+Slide 1 covers Disaster Safety First (checklists, emergency contacts, rapid response guides).
+Slide 2 covers Volunteer Planning (response shifts, team roles, relief zone availability).
+Slide 3 covers offline readiness, keeping the Skip, Next, and Get Started navigation buttons intact.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [eec8f89] - 2026-12-31 10:55:15 IST
 
 - **Progression**: `f97e17f` --> `624e697` --> `eec8f89`
