@@ -4,7 +4,6 @@ import 'screens/calculator_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/guide_screen.dart';
 import 'screens/splash_screen.dart';
-import 'screens/tasks_screen.dart';
 import 'screens/volunteers_screen.dart';
 import 'theme/app_theme.dart';
 
@@ -38,13 +37,12 @@ class _MainShellState extends State<MainShell> {
   Widget build(BuildContext context) {
     final destinations = <Widget>[
       DashboardScreen(
-        onCalculate: () => setState(() => _selectedIndex = 1),
-        onOpenHistory: () => setState(() => _selectedIndex = 2),
-        onOpenGuide: () => setState(() => _selectedIndex = 4),
+        onCalculate: () => setState(() => _selectedIndex = 2),
+        onOpenHistory: () => setState(() => _selectedIndex = 1),
+        onOpenGuide: () => setState(() => _selectedIndex = 3),
       ),
-      const CalculatorScreen(),
-      const TasksScreen(),
       const VolunteersScreen(),
+      const CalculatorScreen(),
       const GuideScreen(),
     ];
 
@@ -56,28 +54,23 @@ class _MainShellState extends State<MainShell> {
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home),
+            selectedIcon: Icon(Icons.home_rounded),
             label: 'Home',
           ),
           NavigationDestination(
-            icon: Icon(Icons.calculate_outlined),
-            selectedIcon: Icon(Icons.calculate),
-            label: 'Plan',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.checklist_outlined),
-            selectedIcon: Icon(Icons.checklist),
-            label: 'Tasks',
-          ),
-          NavigationDestination(
             icon: Icon(Icons.groups_outlined),
-            selectedIcon: Icon(Icons.groups),
-            label: 'Team',
+            selectedIcon: Icon(Icons.groups_rounded),
+            label: 'Volunteers',
           ),
           NavigationDestination(
-            icon: Icon(Icons.menu_book_outlined),
-            selectedIcon: Icon(Icons.menu_book),
-            label: 'Guide',
+            icon: Icon(Icons.event_note_outlined),
+            selectedIcon: Icon(Icons.event_note_rounded),
+            label: 'Planner',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.health_and_safety_outlined),
+            selectedIcon: Icon(Icons.health_and_safety_rounded),
+            label: 'Safety',
           ),
         ],
       ),
