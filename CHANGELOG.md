@@ -2,6 +2,25 @@
 
 ---
 
+## [8780562] - 2026-12-31 12:01:10 IST
+
+- **Progression**: `5a13d5d` --> `05f7651` --> `8780562`
+- **Old Commit Hash**: `5a13d5d`
+- **New Commit Hash**: `8780562`
+- **Timestamp (IST)**: `2026-12-31 12:01:10 IST`
+- **Commit Message**: `feat(db): integrate SQLite database with CRUD for volunteers, tasks, and shifts`
+
+### Progression Summary
+Added `sqflite: ^2.4.1` and `path: ^1.9.1` dependencies to `Source-Code/pubspec.yaml`.
+Created singleton `DatabaseService` (`services/database_service.dart`) initializing `shiftaid.db` with `volunteers`, `tasks`, and `shifts` tables.
+Implemented complete `insert`, `get`, `update`, and `delete` CRUD operations for all three tables.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [5a13d5d] - 2026-12-31 11:58:30 IST
 
 - **Progression**: `02bf622` --> `8d11bfc` --> `5a13d5d`
