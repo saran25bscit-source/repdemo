@@ -2,6 +2,25 @@
 
 ---
 
+## [1393f11] - 2026-12-31 10:58:15 IST
+
+- **Progression**: `aaed0e6` --> `77f4adc` --> `1393f11`
+- **Old Commit Hash**: `aaed0e6`
+- **New Commit Hash**: `1393f11`
+- **Timestamp (IST)**: `2026-12-31 10:58:15 IST`
+- **Commit Message**: `feat(auth): add login, registration, validation, and local auth service`
+
+### Progression Summary
+Added `AuthService` (`services/auth_service.dart`) using `shared_preferences` with offline-first salted password hashing and session management.
+Added `LoginScreen` and `RegisterScreen` with full email, password strength (8+ chars, uppercase, number), and confirm-password validation plus visibility toggles.
+Updated `OnboardingScreen` to navigate to `LoginScreen` upon Skip or Get Started.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [aaed0e6] - 2026-12-31 10:56:40 IST
 
 - **Progression**: `eec8f89` --> `e39f09e` --> `aaed0e6`
