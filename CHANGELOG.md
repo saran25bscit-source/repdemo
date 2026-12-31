@@ -2,6 +2,25 @@
 
 ---
 
+## [a1473a4] - 2026-12-31 13:25:30 IST
+
+- **Progression**: `e22522a` --> `f0c5514` --> `a1473a4`
+- **Old Commit Hash**: `e22522a`
+- **New Commit Hash**: `a1473a4`
+- **Timestamp (IST)**: `2026-12-31 13:25:30 IST`
+- **Commit Message**: `fix(theme): remove unsupported CupertinoPageTransitionsBuilder for release build`
+
+### Progression Summary
+Installed Flutter 3.50.4 (`C:\src\flutter`) and Android SDK (`C:\Android\Sdk`).
+Removed unsupported `CupertinoPageTransitionsBuilder` from `app_theme.dart` so `flutter build apk --release` compiles cleanly.
+Built the **ShiftAid** release APK (`53.24 MB`) and copied it to `apk/shiftaid-1.0.0.apk`.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [e22522a] - 2026-12-31 12:25:30 IST
 
 - **Progression**: `d45824e` --> `1603871` --> `e22522a`
