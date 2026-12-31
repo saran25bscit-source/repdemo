@@ -5,6 +5,7 @@ import 'screens/dashboard_screen.dart';
 import 'screens/guide_screen.dart';
 import 'screens/history_screen.dart';
 import 'screens/splash_screen.dart';
+import 'screens/volunteers_screen.dart';
 import 'theme/app_theme.dart';
 
 class ShiftAidApp extends StatelessWidget {
@@ -39,10 +40,11 @@ class _MainShellState extends State<MainShell> {
       DashboardScreen(
         onCalculate: () => setState(() => _selectedIndex = 1),
         onOpenHistory: () => setState(() => _selectedIndex = 2),
-        onOpenGuide: () => setState(() => _selectedIndex = 3),
+        onOpenGuide: () => setState(() => _selectedIndex = 4),
       ),
       const CalculatorScreen(),
       const HistoryScreen(),
+      const VolunteersScreen(),
       const GuideScreen(),
     ];
 
@@ -66,6 +68,11 @@ class _MainShellState extends State<MainShell> {
             icon: Icon(Icons.history_outlined),
             selectedIcon: Icon(Icons.history),
             label: 'History',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.groups_outlined),
+            selectedIcon: Icon(Icons.groups),
+            label: 'Team',
           ),
           NavigationDestination(
             icon: Icon(Icons.menu_book_outlined),
