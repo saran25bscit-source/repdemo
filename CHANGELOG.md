@@ -2,6 +2,24 @@
 
 ---
 
+## [4cecca2] - 2026-12-31 11:09:15 IST
+
+- **Progression**: `6c10f82` --> `f9839ec` --> `4cecca2`
+- **Old Commit Hash**: `6c10f82`
+- **New Commit Hash**: `4cecca2`
+- **Timestamp (IST)**: `2026-12-31 11:09:15 IST`
+- **Commit Message**: `feat(safety): add disaster safety guides for floods, earthquakes, cyclones, and fires`
+
+### Progression Summary
+Updated `GuideScreen` (`screens/guide_screen.dart`) into a full Disaster Safety Guide index covering **Floods**, **Earthquakes**, **Cyclones**, and **Fires**.
+Added `_DisasterDetailScreen` with clear, simple **Before**, **During**, and **After** safety instruction cards for each disaster type.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [6c10f82] - 2026-12-31 11:07:30 IST
 
 - **Progression**: `fb7555f` --> `5490e0f` --> `6c10f82`
