@@ -3,8 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import 'screens/calculator_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/guide_screen.dart';
-import 'screens/history_screen.dart';
 import 'screens/splash_screen.dart';
+import 'screens/tasks_screen.dart';
 import 'screens/volunteers_screen.dart';
 import 'theme/app_theme.dart';
 
@@ -43,7 +43,7 @@ class _MainShellState extends State<MainShell> {
         onOpenGuide: () => setState(() => _selectedIndex = 4),
       ),
       const CalculatorScreen(),
-      const HistoryScreen(),
+      const TasksScreen(),
       const VolunteersScreen(),
       const GuideScreen(),
     ];
@@ -65,9 +65,9 @@ class _MainShellState extends State<MainShell> {
             label: 'Plan',
           ),
           NavigationDestination(
-            icon: Icon(Icons.history_outlined),
-            selectedIcon: Icon(Icons.history),
-            label: 'History',
+            icon: Icon(Icons.checklist_outlined),
+            selectedIcon: Icon(Icons.checklist),
+            label: 'Tasks',
           ),
           NavigationDestination(
             icon: Icon(Icons.groups_outlined),
