@@ -5,7 +5,7 @@ import 'package:shiftaid/app.dart';
 void main() {
   testWidgets('App shell renders navigation', (tester) async {
     await tester.pumpWidget(const ShiftAidApp());
-    expect(find.text('RainWater'), findsOneWidget);
+    expect(find.text('ShiftAid'), findsOneWidget);
     expect(find.text('Calculate'), findsOneWidget);
     expect(find.text('History'), findsOneWidget);
     expect(find.text('Guide'), findsOneWidget);
