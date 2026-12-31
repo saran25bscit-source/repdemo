@@ -2,6 +2,25 @@
 
 ---
 
+## [8db6579] - 2026-12-31 12:14:30 IST
+
+- **Progression**: `39f6bd0` --> `959b006` --> `8db6579`
+- **Old Commit Hash**: `39f6bd0`
+- **New Commit Hash**: `8db6579`
+- **Timestamp (IST)**: `2026-12-31 12:14:30 IST`
+- **Commit Message**: `feat(offline): add local offline backup and restore service`
+
+### Progression Summary
+Added `OfflineStorageService` (`services/offline_storage_service.dart`) to preserve all ShiftAid data locally without internet access.
+Supports creating and restoring local JSON backup snapshots across volunteers, shifts, tasks, assignments, preparedness checklist, and notification read states.
+Added helpers to retrieve the last saved timestamp and stored record counts for each dataset.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [39f6bd0] - 2026-12-31 12:11:00 IST
 
 - **Progression**: `4d757eb` --> `7e4b0c7` --> `39f6bd0`
