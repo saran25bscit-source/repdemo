@@ -15,19 +15,19 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   static const _pages = [
     (
-      icon: Icons.event_note_rounded,
-      title: 'Organize every shift',
-      description: 'Plan your schedule, track hours, and stay ahead of upcoming shifts effortlessly.',
+      icon: Icons.health_and_safety_rounded,
+      title: 'Disaster Safety First',
+      description: 'Access verified safety checklists, emergency contacts, and rapid response guides when it matters most.',
     ),
     (
-      icon: Icons.swap_horiz_rounded,
-      title: 'Clear handovers',
-      description: 'Share key notes and pending tasks so every team transition runs smoothly.',
+      icon: Icons.groups_rounded,
+      title: 'Volunteer Planning',
+      description: 'Organize response shifts, assign team roles, and track volunteer availability across relief zones.',
     ),
     (
       icon: Icons.offline_pin_rounded,
-      title: 'Ready offline',
-      description: 'Access your shift planner, history, and guides anytime on Android devices.',
+      title: 'Ready Offline Anytime',
+      description: 'View shift rosters, handover notes, and safety protocols even without an internet connection.',
     ),
   ];
 
