@@ -2,6 +2,25 @@
 
 ---
 
+## [aac1ade] - 2026-12-31 12:18:15 IST
+
+- **Progression**: `ae272ef` --> `9294ddb` --> `aac1ade`
+- **Old Commit Hash**: `ae272ef`
+- **New Commit Hash**: `aac1ade`
+- **Timestamp (IST)**: `2026-12-31 12:18:15 IST`
+- **Commit Message**: `feat(nav): update bottom navigation bar to Home, Volunteers, Planner, and Safety`
+
+### Progression Summary
+Updated `MainShell` bottom `NavigationBar` in `app.dart` to four primary tabs: **Home**, **Volunteers**, **Planner**, and **Safety**.
+Preserved smooth state-keeping transitions using `IndexedStack` across all destinations.
+Updated dashboard tab navigation callbacks to match the new tab order.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [ae272ef] - 2026-12-31 12:16:30 IST
 
 - **Progression**: `8db6579` --> `2435248` --> `ae272ef`
