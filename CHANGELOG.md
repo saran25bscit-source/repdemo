@@ -2,6 +2,25 @@
 
 ---
 
+## [6c40779] - 2026-12-31 11:02:15 IST
+
+- **Progression**: `21a9e08` --> `e20b544` --> `6c40779`
+- **Old Commit Hash**: `21a9e08`
+- **New Commit Hash**: `6c40779`
+- **Timestamp (IST)**: `2026-12-31 11:02:15 IST`
+- **Commit Message**: `feat(shifts): add emergency shift planner with add, edit, and delete`
+
+### Progression Summary
+Added `EmergencyShift` model (`models/shift.dart`) storing title, date, time, location, and assigned volunteers with JSON serialization.
+Replaced `CalculatorScreen` with the **Emergency Shift Planner** supporting add, edit, and delete dialogs using `showDatePicker`, `showTimePicker`, and `shared_preferences` persistence.
+Displays volunteer chips, location, date, and time on each shift card.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [21a9e08] - 2026-12-31 11:01:00 IST
 
 - **Progression**: `5d7c4c6` --> `87b68fa` --> `21a9e08`
