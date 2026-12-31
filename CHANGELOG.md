@@ -2,6 +2,25 @@
 
 ---
 
+## [6c10f82] - 2026-12-31 11:07:30 IST
+
+- **Progression**: `fb7555f` --> `5490e0f` --> `6c10f82`
+- **Old Commit Hash**: `fb7555f`
+- **New Commit Hash**: `6c10f82`
+- **Timestamp (IST)**: `2026-12-31 11:07:30 IST`
+- **Commit Message**: `feat(calendar): add interactive calendar for shifts and task deadlines`
+
+### Progression Summary
+Added `CalendarScreen` (`screens/calendar_screen.dart`) using `CalendarDatePicker` to browse dates and view scheduled `EmergencyShift` and `TaskItem` deadlines from `shared_preferences`.
+Supports toggling task completion and removing scheduled shifts directly from the selected date view, plus a refresh action.
+Updated `DashboardScreen` Quick Access button to open **Calendar** directly.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [fb7555f] - 2026-12-31 11:05:45 IST
 
 - **Progression**: `6c40779` --> `530a0c2` --> `fb7555f`
