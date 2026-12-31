@@ -2,6 +2,25 @@
 
 ---
 
+## [5a13d5d] - 2026-12-31 11:58:30 IST
+
+- **Progression**: `02bf622` --> `8d11bfc` --> `5a13d5d`
+- **Old Commit Hash**: `02bf622`
+- **New Commit Hash**: `5a13d5d`
+- **Timestamp (IST)**: `2026-12-31 11:58:30 IST`
+- **Commit Message**: `feat(notifications): add in-app notification history and read status`
+
+### Progression Summary
+Added `NotificationsScreen` (`screens/notifications_screen.dart`) showing emergency advisories, upcoming shifts (`shiftaid_shifts`), and pending task deadlines (`shiftaid_tasks`).
+Persisted read/unread status in `shared_preferences` (`shiftaid_notifications_read`) with unread badges, tap-to-mark-read, and a **Mark all read** button.
+Wired the notification bell icon on `DashboardScreen` to open `NotificationsScreen`.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [02bf622] - 2026-12-31 11:56:20 IST
 
 - **Progression**: `b8fd0e1` --> `dc8afb5` --> `02bf622`
