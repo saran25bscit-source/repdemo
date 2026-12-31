@@ -2,6 +2,25 @@
 
 ---
 
+## [21a9e08] - 2026-12-31 11:01:00 IST
+
+- **Progression**: `5d7c4c6` --> `87b68fa` --> `21a9e08`
+- **Old Commit Hash**: `5d7c4c6`
+- **New Commit Hash**: `21a9e08`
+- **Timestamp (IST)**: `2026-12-31 11:01:00 IST`
+- **Commit Message**: `feat(volunteers): add profile CRUD with skills and availability`
+
+### Progression Summary
+Added `Volunteer` data model (`models/volunteer.dart`) storing name, phone, skills list, and availability with JSON serialization.
+Created `VolunteersScreen` (`screens/volunteers_screen.dart`) supporting add, edit, and delete dialogs with `shared_preferences` offline persistence and skill chips.
+Added the **Team** tab to `MainShell` (`app.dart`) and updated the Guide index accordingly.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__10-45-33.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [5d7c4c6] - 2026-12-31 11:00:00 IST
 
 - **Progression**: `1393f11` --> `ccea095` --> `5d7c4c6`
