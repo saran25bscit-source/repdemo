@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/volunteer.dart';
+import 'assignments_screen.dart';
 
 class VolunteersScreen extends StatefulWidget {
   const VolunteersScreen({super.key});
@@ -193,7 +194,20 @@ class _VolunteersScreenState extends State<VolunteersScreen> {
     final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Volunteers')),
+      appBar: AppBar(
+        title: const Text('Volunteers'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.assignment_ind_outlined),
+            tooltip: 'Volunteer Assignments',
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const AssignmentsScreen()),
+              );
+            },
+          ),
+        ],
+      ),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _openEditor(),
         icon: const Icon(Icons.person_add_alt_1_rounded),
