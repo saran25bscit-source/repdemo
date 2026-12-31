@@ -2,6 +2,25 @@
 
 ---
 
+## [6a60392] - 2026-12-31 11:50:45 IST
+
+- **Progression**: `4cecca2` --> `7a5f79a` --> `6a60392`
+- **Old Commit Hash**: `4cecca2`
+- **New Commit Hash**: `6a60392`
+- **Timestamp (IST)**: `2026-12-31 11:50:45 IST`
+- **Commit Message**: `feat(contacts): add Indian emergency contacts page with calling option`
+
+### Progression Summary
+Added `EmergencyContactsScreen` (`screens/emergency_contacts_screen.dart`) with verified Indian emergency numbers (`112`, `100`, `101`, `108`, `1078`, `1091`, `1098`, `1906`, `139`).
+Included a one-tap calling button on each card that copies the number to the clipboard and shows a dial-ready confirmation dialog.
+Linked **Contacts** directly from the Quick Access grid on `DashboardScreen`.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [4cecca2] - 2026-12-31 11:09:15 IST
 
 - **Progression**: `6c10f82` --> `f9839ec` --> `4cecca2`
