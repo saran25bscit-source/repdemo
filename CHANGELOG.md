@@ -2,6 +2,25 @@
 
 ---
 
+## [b8fd0e1] - 2026-12-31 11:53:40 IST
+
+- **Progression**: `6a60392` --> `475ce5a` --> `b8fd0e1`
+- **Old Commit Hash**: `6a60392`
+- **New Commit Hash**: `b8fd0e1`
+- **Timestamp (IST)**: `2026-12-31 11:53:40 IST`
+- **Commit Message**: `feat(checklist): add emergency preparedness checklist with progress tracking`
+
+### Progression Summary
+Added `ChecklistScreen` (`screens/checklist_screen.dart`) organized into **First Aid**, **Water & Food**, and **Essential Supplies**.
+Supports checking/unchecking items persisted in `shared_preferences`, a live readiness progress bar, and a reset button.
+Added a **Preparedness Checklist** button to the `GuideScreen` app bar.
+
+### Keylogger Report
+Latest log file detected: `setup/keylogger/Windows/logs/2026-12-31__11-00-00.log` (not staged or committed).
+Keylogger output was not parsed into this entry because Python is unavailable in the sandbox.
+
+---
+
 ## [6a60392] - 2026-12-31 11:50:45 IST
 
 - **Progression**: `4cecca2` --> `7a5f79a` --> `6a60392`
